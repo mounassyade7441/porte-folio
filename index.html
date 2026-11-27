@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maimouna Yade — Développeuse Web</title>
+  <meta name="description" content="Portfolio de Maimouna Yade, développeuse web en Licence 3.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#accueil" class="logo">M<span>Y</span>.</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Changer de thème">🌙</button>
+        <button class="burger" id="burger" aria-label="Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Accueil -->
+    <section class="hero container" id="accueil">
+      <div class="hero-text">
+        <p class="hello">Bonjour, je suis</p>
+        <h1>Maimouna <span class="accent">Yade</span></h1>
+        <h2 class="typed">Développeuse Web <span id="typed"></span></h2>
+        <p class="hero-desc">
+          Étudiante en Licence 3, passionnée par la création de sites et d'applications web
+          modernes, accessibles et responsives.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn-outline">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-img">
+        <div class="avatar">MY</div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section container reveal" id="apropos">
+      <h2 class="section-title">À propos de moi</h2>
+      <div class="about">
+        <p>
+          Je m'appelle <strong>Maimouna Yade</strong>, je suis étudiante en <strong>Licence 3</strong>
+          et développeuse web. J'aime transformer des idées en interfaces claires et efficaces,
+          du design jusqu'au code.
+        </p>
+        <p>
+          Curieuse et rigoureuse, je continue d'apprendre chaque jour de nouvelles technologies
+          front-end et back-end. Je suis à la recherche d'un <strong>stage / d'une alternance</strong>
+          pour mettre mes compétences en pratique au sein d'une équipe.
+        </p>
+        <p>
+          Passionnée par le numérique, j’aime créer des <strong>sites web modernes, interactifs et responsives</strong>,
+          avec un intérêt particulier pour le <strong>frontend</strong> et la <strong>conception d’interfaces</strong>.
+          Mon objectif : mettre mes compétences au service de projets innovants tout en continuant à évoluer.
+        </p>
+        <div class="stats">
+          <div class="stat"><span class="stat-num">3</span><span>années d'études</span></div>
+          <div class="stat"><span class="stat-num">6+</span><span>projets réalisés</span></div>
+          <div class="stat"><span class="stat-num">∞</span><span>envie d'apprendre</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section class="section container reveal" id="competences">
+      <h2 class="section-title">Compétences</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Front-end</h3>
+          <ul class="tags">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li><li>React</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Back-end</h3>
+          <ul class="tags">
+            <li>PHP</li><li>Laravel</li><li>Node.js</li><li>MySQL</li><li>SQL</li><li>Bases de données</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Outils</h3>
+          <ul class="tags">
+            <li>VS Code</li><li>Terminal</li><li>Git / GitHub</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Bureautique</h3>
+          <ul class="skill-list">
+            <li><strong>Microsoft Word</strong> : rédaction et mise en forme de documents</li>
+            <li><strong>Microsoft Excel</strong> : création de tableaux, formules et gestion des données</li>
+            <li><strong>Microsoft PowerPoint</strong> : création de présentations professionnelles</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Savoir-être</h3>
+          <ul class="tags">
+            <li>Travail en équipe</li><li>Autonomie</li><li>Curiosité</li><li>Rigueur</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section class="section container reveal" id="projets">
+      <h2 class="section-title">Mes projets</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/Capture-zale-shop.jpg" alt="Aperçu de la boutique en ligne Zale Shop International" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Zale Shop International — Boutique en ligne</h3>
+            <p>Site e-commerce de mode féminine : catalogue, panier, favoris, commande avec paiement Wave / Orange Money, confirmation sur WhatsApp et espace administrateur (produits, stock, commandes, clientes, paramètres).</p>
+            <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>Laravel</li><li>MySQL</li></ul>
+            <div class="project-links">
+              <a href="#contact">Code disponible sur demande →</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb" style="--c1: #0f766e; --c2: #3b82f6;" role="img" aria-label="Illustration du projet BiblioQuartier">📚</div>
+          <div class="project-body">
+            <h3>BiblioQuartier — Bibliothèque de quartier</h3>
+            <p>Application web de gestion d'une bibliothèque associative : catalogue avec recherche et filtres, réservations et prolongations pour les adhérents, gestion des livres, des prêts et des retours, et tableau de bord pour les bibliothécaires.</p>
+            <ul class="tags small"><li>React</li><li>Tailwind CSS</li><li>Laravel</li><li>API REST</li><li>MySQL</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/mounassyade7441/biblioquartier" target="_blank" rel="noopener">Code sur GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="images/Capture-cullote.PNG" alt="Aperçu du site vitrine Douce Femina" loading="lazy">
+          </div>
+          <div class="project-body">
+            <h3>Douce Femina — Site vitrine</h3>
+            <p>Site vitrine pour une culotte menstruelle lavable : présentation du produit, choix de taille et de couleur, conseils d'entretien et FAQ interactive.</p>
+            <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul>
+            <div class="project-links">
+              <a href="https://mounassyade7441.github.io/site-vitrine-cullote/" target="_blank" rel="noopener">Voir le site ↗</a>
+              <a href="https://github.com/mounassyade7441/site-vitrine-cullote" target="_blank" rel="noopener">Code sur GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Parcours -->
+    <section class="section container reveal" id="parcours">
+      <h2 class="section-title">Parcours</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-date">2025 – 2026</span>
+          <h3>Licence 3 — Informatique / Développement web</h3>
+          <p>Universite numerique Cheikh Hamidou Kane— projets web, bases de données, génie logiciel.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">Stage — 6 mois</span>
+          <h3>Stage chez Jokalante</h3>
+          <p>Conception et création d'applications web au sein d'une équipe professionnelle.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2024 – 2025</span>
+          <h3>Formation Force N</h3>
+          <p>Formation sur les bases de données : conception, modélisation et requêtes SQL.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2024 – 2025</span>
+          <h3>Licence 2</h3>
+          <p>Programmation orientée objet, algorithmique, développement web.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-date">2023 – 2024</span>
+          <h3>Licence 1</h3>
+          <p>Bases de la programmation, mathématiques, réseaux.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container reveal" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-intro">
+        Vous recherchez une développeuse web motivée pour un stage, une alternance ou un projet ?
+        Je serais ravie d’échanger avec vous. N’hésitez pas à me contacter, je vous répondrai rapidement !
+      </p>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <a href="mailto:myade7441@gmail.com">📧 myade7441@gmail.com</a>
+          <a href="https://www.linkedin.com/in/sokhna-maï-yade-580181339" target="_blank" rel="noopener">🔗 LinkedIn — Sokhna Maï Yade</a>
+        </div>
+        <form class="contact-form" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="contact">
+          <p hidden><label>Ne pas remplir : <input name="bot-field"></label></p>
+          <input type="text" name="nom" placeholder="Votre nom" required>
+          <input type="email" name="email" placeholder="Votre email" required>
+          <textarea name="message" rows="5" placeholder="Votre message" required></textarea>
+          <button type="submit" class="btn btn-primary">Envoyer</button>
+          <p class="form-msg" id="formMsg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Maimouna Yade — Développeuse Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
